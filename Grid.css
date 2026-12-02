@@ -1,0 +1,907 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==================== STRUCTURE GLOBALE (GRID-TEMPLATE-AREAS) ==================== */
+body {
+    background-color: #050d1a;
+    color: #ffffff;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+}
+
+/* ==================== HEADER & NAVIGATION ==================== */
+header {
+    grid-area: header;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "logo nav action";
+    align-items: center;
+    gap: 20px;
+    padding: 15px 50px;
+    background-color: #071326;
+    border-bottom: 1px solid #132a4a;
+}
+
+/* Petit composant Flexbox */
+.logo {
+    grid-area: logo;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-logo {
+    font-size: 30px;
+    color: #00b4ff;
+}
+
+.texte-logo {
+    font-size: 18px;
+    line-height: 1.1;
+}
+
+nav {
+    grid-area: nav;
+    justify-self: center;
+}
+
+/* Petit composant Flexbox */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.actif {
+    color: #00b4ff;
+    border-bottom: 2px solid #00b4ff;
+}
+
+.btn-connexion {
+    grid-area: action;
+    background-color: #00a8ff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-connexion:hover {
+    background-color: #0086cc;
+}
+
+/* ==================== ACCUEIL (HERO) ==================== */
+.hero {
+    grid-area: main;
+    padding: 40px 50px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+    display: grid;
+    grid-template-rows: 1fr auto;
+    grid-template-areas:
+        "contenu"
+        "cartes";
+    gap: 40px;
+}
+
+.hero-contenu {
+    grid-area: contenu;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.fleche-deco {
+    color: #00b4ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero-texte h1 {
+    font-size: 56px;
+    font-style: italic;
+    margin: 10px 0;
+}
+
+.bleu {
+    color: #00b4ff;
+}
+
+.sous-titre {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #e0e6ed;
+}
+
+.slogan {
+    font-size: 17px;
+    color: #b0c4de;
+    margin-bottom: 30px;
+}
+
+/* Petit composant Flexbox */
+.hero-boutons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primaire {
+    background-color: #00b4ff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primaire:hover {
+    background-color: #0086cc;
+}
+
+.btn-secondaire {
+    background-color: transparent;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border: 1px solid #00b4ff;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-secondaire:hover {
+    background-color: rgba(0, 180, 255, 0.15);
+}
+
+.hero-image {
+    justify-self: end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+}
+
+/* Grille de cartes responsive */
+.cartes-infos {
+    grid-area: cartes;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Petit composant Flexbox */
+.carte {
+    background-color: rgba(13, 31, 61, 0.7);
+    border: 1px solid #1c3d6e;
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.carte-icone {
+    font-size: 28px;
+    color: #00b4ff;
+}
+
+.carte h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.carte p {
+    font-size: 13px;
+    color: #a0b4cc;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 15px;
+    background-color: #040a14;
+    font-size: 13px;
+    color: #7a8fa6;
+    border-top: 1px solid #132a4a;
+}
+
+/* ==================== À PROPOS ==================== */
+.apropos-section {
+    grid-area: main;
+    padding: 40px 80px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+    display: grid;
+    align-content: center;
+}
+
+/* Petit composant Flexbox */
+.fil-ariane {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 35px;
+    color: #a0b4cc;
+}
+
+.icone-maison {
+    background-color: #102a4c;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.fil-ariane a {
+    color: #00b4ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.fil-ariane a:hover {
+    text-decoration: underline;
+}
+
+.page-courante {
+    color: #ffffff;
+}
+
+.apropos-contenu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    align-items: center;
+    gap: 50px;
+}
+
+.apropos-texte {
+    max-width: 550px;
+}
+
+.apropos-texte h1 {
+    font-size: 42px;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.apropos-texte p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #d0dceb;
+    margin-bottom: 22px;
+}
+
+.apropos-texte .btn-primaire {
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.apropos-image {
+    justify-self: end;
+}
+
+.cadre-image {
+    background-color: #0b2240;
+    padding: 12px;
+    border: 2px solid #00b4ff;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(0, 180, 255, 0.25);
+}
+
+.cadre-image img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+/* ==================== ÉQUIPE ==================== */
+.equipe-section {
+    grid-area: main;
+    padding: 40px 80px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+}
+
+.entete-page {
+    margin-bottom: 35px;
+}
+
+.entete-page h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.entete-page p {
+    color: #b0c4de;
+    font-size: 16px;
+}
+
+/* Grille de cartes responsive */
+.equipe-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.membre-carte {
+    background-color: rgba(13, 31, 61, 0.75);
+    border: 1px solid #1c3d6e;
+    border-radius: 14px;
+    padding: 25px 20px;
+    text-align: center;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    justify-items: center;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.membre-carte:hover {
+    transform: translateY(-5px);
+    border-color: #00b4ff;
+}
+
+.avatar {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.membre-carte h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.role {
+    display: inline-block;
+    background-color: rgba(0, 180, 255, 0.15);
+    color: #00b4ff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.membre-carte p {
+    font-size: 14px;
+    color: #c0d2e6;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+.btn-membre {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid #00b4ff;
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-membre:hover {
+    background-color: #00b4ff;
+}
+
+.bas-page-action {
+    margin-top: 35px;
+}
+
+/* ==================== ÉVÉNEMENTS ==================== */
+.evenements-section {
+    grid-area: main;
+    padding: 40px 80px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+}
+
+.entete-evenements {
+    margin-bottom: 30px;
+}
+
+.entete-evenements h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.entete-evenements p {
+    color: #b0c4de;
+    font-size: 16px;
+}
+
+.liste-evenements {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 900px;
+}
+
+.carte-evenement {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "date infos visuel";
+    align-items: center;
+    background-color: rgba(13, 31, 61, 0.8);
+    border: 1px solid #1c3d6e;
+    border-radius: 14px;
+    padding: 18px 22px;
+    gap: 20px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.carte-evenement:hover {
+    border-color: #00b4ff;
+    transform: translateX(5px);
+}
+
+/* Petit composant Flexbox */
+.date-badge {
+    grid-area: date;
+    background-color: #0077cc;
+    border: 1px solid #00b4ff;
+    border-radius: 12px;
+    width: 75px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.date-badge .jour {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.date-badge .mois {
+    font-size: 14px;
+    color: #d9f0ff;
+    margin-top: 4px;
+}
+
+.infos-evenement {
+    grid-area: infos;
+}
+
+.infos-evenement h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.detail-event {
+    font-size: 14px;
+    color: #b0c4de;
+    margin-bottom: 5px;
+}
+
+.visuel-evenement {
+    grid-area: visuel;
+    position: relative;
+    width: 210px;
+    height: 115px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #1c3d6e;
+}
+
+.visuel-evenement img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.btn-inscrire {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background-color: #00a8ff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+}
+
+.btn-inscrire:hover {
+    background-color: #0082c8;
+}
+
+/* ==================== GALERIE ==================== */
+.galerie-section {
+    grid-area: main;
+    padding: 40px 80px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+}
+
+.entete-galerie {
+    margin-bottom: 30px;
+}
+
+.entete-galerie h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.entete-galerie p {
+    color: #b0c4de;
+    font-size: 16px;
+}
+
+/* Grille de cartes responsive */
+.galerie-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.photo-carte {
+    background-color: rgba(13, 31, 61, 0.8);
+    border: 1px solid #1c3d6e;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.photo-carte:hover {
+    transform: translateY(-5px);
+    border-color: #00b4ff;
+}
+
+.photo-carte img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-legende {
+    padding: 14px 16px;
+}
+
+.photo-legende h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.photo-legende span {
+    font-size: 13px;
+    color: #00b4ff;
+}
+
+/* ==================== ADHÉSION ==================== */
+.adhesion-section {
+    grid-area: main;
+    padding: 40px 80px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+}
+
+.adhesion-conteneur {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    align-items: center;
+    gap: 50px;
+}
+
+.formulaire-carte {
+    width: 100%;
+    max-width: 520px;
+    background-color: rgba(13, 31, 61, 0.85);
+    border: 1px solid #1c3d6e;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0 25px rgba(0, 180, 255, 0.12);
+}
+
+/* Petit composant Flexbox */
+.formulaire-entete {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.icone-groupe {
+    font-size: 36px;
+}
+
+.formulaire-entete h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.formulaire-entete p {
+    font-size: 14px;
+    color: #b0c4de;
+}
+
+.form-adhesion {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.champ-groupe {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+}
+
+.champ-groupe label {
+    font-size: 14px;
+    color: #d0dceb;
+    font-weight: bold;
+}
+
+.champ-groupe input,
+.champ-groupe select,
+.champ-groupe textarea {
+    background-color: #071326;
+    border: 1px solid #1c3d6e;
+    border-radius: 8px;
+    padding: 11px 14px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.champ-groupe input:focus,
+.champ-groupe select:focus,
+.champ-groupe textarea:focus {
+    border-color: #00b4ff;
+}
+
+.btn-envoyer {
+    background-color: #00a8ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.3s;
+}
+
+.btn-envoyer:hover {
+    background-color: #0082c8;
+}
+
+.adhesion-deco {
+    width: 100%;
+    max-width: 450px;
+    justify-self: end;
+    background-color: rgba(13, 31, 61, 0.5);
+    border: 1px solid #1c3d6e;
+    border-radius: 16px;
+    padding: 35px;
+    text-align: center;
+}
+
+.cercle-engrenage {
+    font-size: 80px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 25px #00b4ff;
+}
+
+.adhesion-deco h3 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #00b4ff;
+}
+
+.adhesion-deco ul {
+    list-style: none;
+    text-align: left;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    font-size: 15px;
+    color: #d0dceb;
+}
+
+/* ==================== CONTACT ==================== */
+.contact-section {
+    grid-area: main;
+    padding: 40px 80px;
+    background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
+}
+
+.entete-contact {
+    margin-bottom: 30px;
+}
+
+.entete-contact h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.entete-contact p {
+    color: #b0c4de;
+    font-size: 16px;
+}
+
+.contact-conteneur {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    align-items: start;
+    gap: 45px;
+}
+
+.infos-contact {
+    width: 100%;
+    max-width: 440px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+/* Petit composant Flexbox */
+.info-boite {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(13, 31, 61, 0.8);
+    border: 1px solid #1c3d6e;
+    border-radius: 12px;
+    padding: 18px 20px;
+    transition: border-color 0.3s;
+}
+
+.info-boite:hover {
+    border-color: #00b4ff;
+}
+
+.info-icone {
+    font-size: 26px;
+}
+
+.info-boite h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #00b4ff;
+}
+
+.info-boite p {
+    font-size: 14px;
+    color: #d0dceb;
+}
+
+.formulaire-carte h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+/* ==================== INDEX 2 (APERÇU) ==================== */
+.apercu-section {
+    padding: 40px 50px 55px;
+    background-color: #061021;
+    border-top: 1px solid #132a4a;
+}
+
+.apercu-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.bloc-apercu {
+    background-color: rgba(13, 31, 61, 0.7);
+    border: 1px solid #1c3d6e;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+/* Petit composant Flexbox */
+.entete-bloc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.entete-bloc h2 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.lien-voir-tout {
+    color: #00b4ff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.lien-voir-tout:hover {
+    text-decoration: underline;
+}
+
+/* Grille de cartes responsive (Mini Projets) */
+.mini-projets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+}
+
+.mini-carte {
+    background-color: #071326;
+    border: 1px solid #1c3d6e;
+    border-radius: 10px;
+    padding: 12px;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+.mini-carte img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.mini-carte h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.mini-carte p {
+    font-size: 12px;
+    color: #b0c4de;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.badge {
+    justify-self: start;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 12px;
+}
+
+.badge-bleu {
+    background-color: rgba(0, 180, 255, 0.2);
+    color: #00b4ff;
+}
