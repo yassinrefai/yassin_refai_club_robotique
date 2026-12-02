@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboTech Club - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js"></script>
+</head>
+<body>
+
+    <header id="entete-page">
+        <div class="logo" id="logo-club">
+            <span class="icone-logo">⚙️</span>
+            <div class="texte-logo">
+                <strong>RoboTech</strong><br>
+                <span>Club</span>
+            </div>
+        </div>
+
+        <nav id="barre-navigation">
+            <ul>
+                <li><a href="index.html" class="actif">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html">Adhésion</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="connexion.html" id="btn-connexion" class="btn-connexion">Connexion</a>
+    </header>
+
+    <main class="hero" id="section-hero">
+        <div class="hero-contenu">
+            <div class="hero-texte">
+                <span class="fleche-deco">→</span>
+                <h1 id="titre-hero">RoboTech <span class="bleu">Club</span></h1>
+                <p class="sous-titre">Innovation • Robotique • Intelligence artificielle</p>
+                <p class="slogan">Le futur se construit aujourd'hui.</p>
+
+                <div class="hero-boutons">
+                    <a href="apropos.html" id="btn-decouvrir" class="btn-primaire">Découvrir le club →</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="robot.jpg" id="img-robot-hero" alt="Robot futuriste RoboTech Club">
+            </div>
+        </div>
+
+        <section class="cartes-infos" id="cartes-infos">
+            <div class="carte" id="carte-iset">
+                <div class="carte-icone">🏛️</div>
+                <div>
+                    <h3>ISET</h3>
+                    <p>Institut Supérieur des Études Technologiques</p>
+                </div>
+            </div>
+
+            <div class="carte" id="carte-communaute">
+                <div class="carte-icone">👥</div>
+                <div>
+                    <h3>Une communauté</h3>
+                    <p>d'étudiants passionnés</p>
+                </div>
+            </div>
+
+            <div class="carte" id="carte-projets-info">
+                <div class="carte-icone">⚙️</div>
+                <div>
+                    <h3>Projets innovants</h3>
+                    <p>et événements</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="apercu-section" id="section-apercu">
+        <div class="apercu-grille">
+
+            <div class="bloc-apercu" id="bloc-projets">
+                <div class="entete-bloc">
+                    <h2>📦 Nos Projets</h2>
+                   <p> Voir tous les projets → </p>
+                </div>
+
+                <div id="filtres-index" style="display:flex; align-items:center; gap:8px; margin-bottom:14px; flex-wrap:wrap;">
+                    <button type="button" id="btn-filtre-tous" onclick="filtrerProjetsIndex('Tous')" class="btn-secondaire" style="padding:5px 12px; font-size:12px;">Tous</button>
+                    <button type="button" id="btn-filtre-robotique" onclick="filtrerProjetsIndex('Robotique')" class="btn-secondaire" style="padding:5px 12px; font-size:12px;">Robotique</button>
+                    <button type="button" id="btn-filtre-iot" onclick="filtrerProjetsIndex('IoT')" class="btn-secondaire" style="padding:5px 12px; font-size:12px;">IoT</button>
+                    <button type="button" id="btn-filtre-ia" onclick="filtrerProjetsIndex('IA')" class="btn-secondaire" style="padding:5px 12px; font-size:12px;">IA</button>
+                    <span id="compteur-projets-index" style="margin-left:6px; color:#00b4ff; font-size:12px; font-weight:bold;">3 projets</span>
+                </div>
+
+                <div class="mini-projets" id="liste-mini-projets">
+                    <div class="mini-carte" id="mini-projet-1">
+                        <img src="watermarked_img_16689712372376874623.jpg" alt="Bras Robotique">
+                        <h3>Bras Robotique</h3>
+                        <p>Un bras robotisé contrôlé par Arduino.</p>
+                        <span class="badge badge-bleu" id="domaine-projet-1">Robotique</span>
+                    </div>
+
+                    <div class="mini-carte" id="mini-projet-2">
+                        <img src="rover.jpg" alt="Robot Rover">
+                        <h3>Robot Rover</h3>
+                        <p>Robot mobile intelligent.</p>
+                        <span class="badge badge-violet" id="domaine-projet-2">IoT</span>
+                    </div>
+
+                    <div class="mini-carte" id="mini-projet-3">
+                        <img src="watermarked_img_60758375473883912.jpg" alt="Main Robotique">
+                        <h3>Main Robotique</h3>
+                        <p>Une main robotisée précise.</p>
+                        <span class="badge badge-vert" id="domaine-projet-3">IA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne droite : Événements à venir -->
+            <div class="bloc-apercu" id="bloc-evenements">
+                <div class="entete-bloc">
+                    <h2>📅 Événements à venir</h2>
+                    <a href="evenements.html" class="lien-voir-tout">Voir tous →</a>
+                </div>
+
+                <div class="mini-evenements" id="liste-mini-evenements">
+                    <div class="mini-event" id="mini-event-1">
+                        <div class="mini-date">
+                            <strong>25</strong>
+                            <span>Avr</span>
+                        </div>
+                        <div class="mini-event-infos">
+                            <h3>Workshop : Robotique avec Arduino</h3>
+                            <p>📍 ISET - Salle 203 • 🕒 14:00 - 17:00</p>
+                        </div>
+                        <a href="adhesion.html" class="btn-mini-inscrire">S'inscrire →</a>
+                    </div>
+
+                    <div class="mini-event" id="mini-event-2">
+                        <div class="mini-date">
+                            <strong>15</strong>
+                            <span>Mai</span>
+                        </div>
+                        <div class="mini-event-infos">
+                            <h3>Compétition de Robots</h3>
+                            <p>📍 ISET • 🕒 09:00 - 17:00</p>
+                        </div>
+                        <a href="adhesion.html" class="btn-mini-inscrire">S'inscrire →</a>
+                    </div>
+                </div>
+
+                <div class="appel-adhesion" id="appel-adhesion">
+                    <h3>Envie de rejoindre l'aventure ?</h3>
+                    <p>Rejoignez nos équipes techniques dès cette année universitaire.</p>
+                    <a href="adhesion.html" id="btn-rejoindre" class="btn-primaire">Rejoindre le Club →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="pied-page">
+        <p>&copy; 2026 RoboTech Club - ISET. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
