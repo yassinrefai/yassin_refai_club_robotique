@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboTech Club - Adhésion</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js"></script>
+</head>
+<body>
+
+    <header id="entete-page">
+        <div class="logo" id="logo-club">
+            <span class="icone-logo">⚙️</span>
+            <div class="texte-logo">
+                <strong>RoboTech</strong><br>
+                <span>Club</span>
+            </div>
+        </div>
+
+        <nav id="barre-navigation">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html" class="actif">Adhésion</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="connexion.html" id="btn-connexion" class="btn-connexion">Connexion</a>
+    </header>
+
+    <main id="contenu-adhesion" class="adhesion-section">
+
+        <div id="fil-ariane-adhesion" class="fil-ariane">
+            <span class="icone-maison">🏠</span>
+            <a href="index.html">Accueil</a> <span>&gt;</span> <span class="page-courante">Adhésion</span>
+        </div>
+
+        <div id="conteneur-adhesion" class="adhesion-conteneur">
+            <div id="carte-formulaire-adhesion" class="formulaire-carte">
+                <div class="formulaire-entete">
+                    <span class="icone-groupe">👥</span>
+                    <div>
+                        <h1>Rejoindre le <span class="bleu">Club</span></h1>
+                        <p>Remplissez le formulaire pour devenir membre du RoboTech Club.</p>
+                    </div>
+                </div>
+
+                <form id="form-adhesion" action="traitement_adhesion.php" method="POST" class="form-adhesion" onsubmit="return verifierFormulaire();">
+                    
+                    <div class="champ-groupe">
+                        <label for="nom">👤 Nom complet</label>
+                        <input type="text" id="nom" name="nom" placeholder="Entrez votre nom et prénom">
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="email">✉️ Email</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@iset.tn">
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="specialite">🎓 Spécialité</label>
+                        <select id="specialite" name="specialite">
+                            <option value="">-- Choisissez votre spécialité --</option>
+                            <option value="TI">Technologies de l'Informatique (TI)</option>
+                            <option value="GE">Génie Électrique (GE)</option>
+                            <option value="GM">Génie Mécanique (GM)</option>
+                            <option value="Autre">Autre spécialité</option>
+                        </select>
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="motivation">📝 Motivation...</label>
+                        <textarea id="motivation" name="motivation" rows="4" placeholder="Expliquez pourquoi vous souhaitez rejoindre le RoboTech Club..."></textarea>
+                    </div>
+
+                    <button type="submit" id="btn-envoyer" class="btn-envoyer">Envoyer ma demande →</button>
+
+                    <div id="message-resultat"></div>
+
+                </form>
+            </div>
+
+            <div id="bloc-avantages" class="adhesion-deco">
+                <div class="cercle-engrenage">⚙️</div>
+                <h3>Pourquoi nous rejoindre ?</h3>
+                <ul>
+                    <li>✅ Ateliers pratiques Arduino &amp; Robotique</li>
+                    <li>✅ Réalisation de projets innovants en équipe</li>
+                    <li>✅ Participation aux compétitions nationales</li>
+                    <li>✅ Certificats et formations en IA &amp; IoT</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bas-page-action">
+            <a href="index.html" id="btn-retour-accueil" class="btn-secondaire">← Retour à l'accueil</a>
+        </div>
+
+    </main>
+
+    <footer id="pied-page">
+        <p>&copy; 2026 RoboTech Club - ISET. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
