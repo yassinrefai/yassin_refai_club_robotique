@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboTech Club - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header id="entete-page">
+        <div class="logo" id="logo-club">
+            <span class="icone-logo">⚙️</span>
+            <div class="texte-logo">
+                <strong>RoboTech</strong><br>
+                <span>Club</span>
+            </div>
+        </div>
+
+        <nav id="barre-navigation">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="equipe.html">Notre équipe</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="adhesion.html">Adhésion</a></li>
+                <li><a href="contact.html" class="actif">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="connexion.html" id="btn-connexion" class="btn-connexion">Connexion</a>
+    </header>
+
+   
+    <main id="contenu-contact" class="contact-section">
+
+       
+        <div id="fil-ariane-contact" class="fil-ariane">
+            <span class="icone-maison">🏠</span>
+            <a href="index.html">Accueil</a> <span>&gt;</span> <span class="page-courante">Contact</span>
+        </div>
+
+        <div id="entete-contact" class="entete-contact">
+            <h1>📬 Contactez-<span class="bleu">nous</span></h1>
+            <p>Une question sur nos ateliers, nos projets ou nos événements ? Envoyez-nous un message.</p>
+        </div>
+
+        <div id="contact-conteneur" class="contact-conteneur">
+
+           
+            <div id="infos-contact" class="infos-contact">
+                <div class="info-boite" id="info-adresse">
+                    <span class="info-icone">📍</span>
+                    <div>
+                        <h3>Adresse</h3>
+                        <p>Institut Supérieur des Études Technologiques (ISET)</p>
+                    </div>
+                </div>
+
+                <div class="info-boite" id="info-email">
+                    <span class="info-icone">✉️</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>contact@robotech-iset.tn</p>
+                    </div>
+                </div>
+
+                <div class="info-boite" id="info-telephone">
+                    <span class="info-icone">📞</span>
+                    <div>
+                        <h3>Téléphone</h3>
+                        <p>+216 70 000 000</p>
+                    </div>
+                </div>
+
+                <div class="info-boite" id="info-disponibilite">
+                    <span class="info-icone">🕒</span>
+                    <div>
+                        <h3>Disponibilité</h3>
+                        <p>Du lundi au vendredi : 13:00 - 17:30</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div id="carte-formulaire-contact" class="formulaire-carte">
+                <h2>Envoyer un message</h2>
+
+                <form id="form-contact" action="traitement_contact.php" method="POST" class="form-adhesion" onsubmit="return verifierContact();">
+                    <div class="champ-groupe">
+                        <label for="nom_contact">👤 Nom complet</label>
+                        <input type="text" id="nom_contact" name="nom_contact" placeholder="Votre nom complet">
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="email_contact">✉️ Email</label>
+                        <input type="email" id="email_contact" name="email_contact" placeholder="votre.email@exemple.com">
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="sujet">📌 Sujet</label>
+                        <input type="text" id="sujet" name="sujet" placeholder="Ex : Question sur le workshop Arduino">
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="message">💬 Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Écrivez votre message ici..."></textarea>
+                    </div>
+
+                    <button type="submit" id="btn-envoyer-contact" class="btn-envoyer">Envoyer le message →</button>
+
+                    
+                    <div id="message-contact"></div>
+                </form>
+            </div>
+
+        </div>
+
+      
+        <div class="bas-page-action">
+            <a href="index.html" id="btn-retour-accueil" class="btn-secondaire">← Retour à l'accueil</a>
+        </div>
+
+    </main>
+
+    
+    <footer id="pied-page">
+        <p>&copy; 2026 RoboTech Club - ISET. Tous droits réservés.</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
