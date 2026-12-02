@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -14,11 +13,13 @@ body {
     flex-direction: column;
 }
 
-
+/* ==================== HEADER ==================== */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
     padding: 15px 50px;
     background-color: #071326;
     border-bottom: 1px solid #132a4a;
@@ -43,6 +44,8 @@ header {
 nav ul {
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     gap: 20px;
 }
 
@@ -75,9 +78,7 @@ nav ul li a.actif {
     background-color: #0086cc;
 }
 
-
-
-
+/* ==================== ACCUEIL (HERO) ==================== */
 .hero {
     flex: 1;
     padding: 40px 50px;
@@ -85,17 +86,20 @@ nav ul li a.actif {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 30px;
 }
 
 .hero-contenu {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
     margin-top: 20px;
 }
 
 .hero-texte {
-    max-width: 55%;
+    flex: 1 1 450px;
 }
 
 .fleche-deco {
@@ -127,9 +131,9 @@ nav ul li a.actif {
     margin-bottom: 30px;
 }
 
-
 .hero-boutons {
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
 }
 
@@ -162,22 +166,28 @@ nav ul li a.actif {
     background-color: rgba(0, 180, 255, 0.15);
 }
 
+.hero-image {
+    flex: 1 1 320px;
+    display: flex;
+    justify-content: center;
+}
 
 .hero-image img {
+    width: 100%;
     max-width: 420px;
     border-radius: 15px;
 }
 
-
 .cartes-infos {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
     gap: 20px;
-    margin-top: 40px;
+    margin-top: 20px;
 }
 
 .carte {
-    flex: 1;
+    flex: 1 1 250px;
     background-color: rgba(13, 31, 61, 0.7);
     border: 1px solid #1c3d6e;
     border-radius: 12px;
@@ -203,26 +213,205 @@ nav ul li a.actif {
     color: #a0b4cc;
 }
 
-
-footer {
-    text-align: center;
-    padding: 15px;
-    background-color: #040a14;
-    font-size: 13px;
-    color: #7a8fa6;
+/* ==================== APERÇU INDEX 2 ==================== */
+.apercu-section {
+    padding: 40px 50px 55px;
+    background-color: #061021;
     border-top: 1px solid #132a4a;
 }
 
+.apercu-grille {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
 
+.bloc-apercu {
+    flex: 1 1 450px;
+    background-color: rgba(13, 31, 61, 0.7);
+    border: 1px solid #1c3d6e;
+    border-radius: 14px;
+    padding: 22px;
+}
 
+.entete-bloc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
 
-/*------------------------------apropos---------------------------*/
+.entete-bloc h2 {
+    font-size: 22px;
+    color: #ffffff;
+}
 
+.lien-voir-tout {
+    color: #00b4ff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
 
+.lien-voir-tout:hover {
+    text-decoration: underline;
+}
 
+.mini-projets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
 
+.mini-carte {
+    flex: 1 1 160px;
+    background-color: #071326;
+    border: 1px solid #1c3d6e;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
 
-   .apropos-section {
+.mini-carte img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.mini-carte h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.mini-carte p {
+    font-size: 12px;
+    color: #b0c4de;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.badge {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 12px;
+}
+
+.badge-bleu {
+    background-color: rgba(0, 180, 255, 0.2);
+    color: #00b4ff;
+}
+
+.badge-violet {
+    background-color: rgba(145, 90, 255, 0.2);
+    color: #b388ff;
+}
+
+.badge-vert {
+    background-color: rgba(0, 200, 120, 0.2);
+    color: #4ce0a5;
+}
+
+.mini-evenements {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.mini-event {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background-color: #071326;
+    border: 1px solid #1c3d6e;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.mini-date {
+    background-color: #0077cc;
+    border-radius: 8px;
+    width: 48px;
+    height: 52px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.mini-date strong {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.mini-date span {
+    font-size: 11px;
+}
+
+.mini-event-infos {
+    flex: 1;
+}
+
+.mini-event-infos h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.mini-event-infos p {
+    font-size: 12px;
+    color: #b0c4de;
+}
+
+.btn-mini-inscrire {
+    background-color: #00a8ff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.btn-mini-inscrire:hover {
+    background-color: #0082c8;
+}
+
+.appel-adhesion {
+    background-color: rgba(0, 180, 255, 0.08);
+    border: 1px dashed #00b4ff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.appel-adhesion h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.appel-adhesion p {
+    font-size: 13px;
+    color: #c0d2e6;
+    margin-bottom: 12px;
+}
+
+.appel-adhesion .btn-primaire {
+    display: inline-block;
+    padding: 9px 18px;
+    font-size: 13px;
+}
+
+/* ==================== À PROPOS ==================== */
+.apropos-section {
     flex: 1;
     padding: 40px 80px;
     background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
@@ -230,7 +419,6 @@ footer {
     flex-direction: column;
     justify-content: center;
 }
-
 
 .fil-ariane {
     display: flex;
@@ -262,17 +450,16 @@ footer {
     color: #ffffff;
 }
 
-
 .apropos-contenu {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     gap: 50px;
 }
 
 .apropos-texte {
-    flex: 1;
-    max-width: 550px;
+    flex: 1 1 400px;
 }
 
 .apropos-texte h1 {
@@ -291,14 +478,13 @@ footer {
 .apropos-texte .btn-primaire {
     display: inline-block;
     margin-top: 10px;
-    border-radius: 8px; 
+    border-radius: 8px;
 }
 
-
 .apropos-image {
-    flex: 1;
+    flex: 1 1 320px;
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
 }
 
 .cadre-image {
@@ -310,23 +496,15 @@ footer {
 }
 
 .cadre-image img {
-    width: 420px;
+    width: 100%;
+    max-width: 420px;
     height: auto;
     border-radius: 12px;
     display: block;
 }
 
-
-
-
-/*------------------------------ÉQUIPE---------------------------*/
-
-
-
-
-
-
-   .equipe-section {
+/* ==================== ÉQUIPE ==================== */
+.equipe-section {
     flex: 1;
     padding: 40px 80px;
     background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
@@ -349,17 +527,19 @@ footer {
 .equipe-grille {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
     flex-wrap: wrap;
+    gap: 20px;
 }
 
 .membre-carte {
-    flex: 1;
-    min-width: 220px;
+    flex: 1 1 220px;
     background-color: rgba(13, 31, 61, 0.75);
     border: 1px solid #1c3d6e;
     border-radius: 14px;
     padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     transition: transform 0.3s, border-color 0.3s;
 }
@@ -392,6 +572,7 @@ footer {
 }
 
 .membre-carte p {
+    flex: 1;
     font-size: 14px;
     color: #c0d2e6;
     margin-bottom: 18px;
@@ -417,14 +598,8 @@ footer {
     margin-top: 35px;
 }
 
-
-
-
-/*------------------------------evenement---------------------------*/
-
-
-
-   .evenements-section {
+/* ==================== ÉVÉNEMENTS ==================== */
+.evenements-section {
     flex: 1;
     padding: 40px 80px;
     background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
@@ -451,11 +626,11 @@ footer {
     max-width: 900px;
 }
 
-
 .carte-evenement {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
     background-color: rgba(13, 31, 61, 0.8);
     border: 1px solid #1c3d6e;
     border-radius: 14px;
@@ -468,7 +643,6 @@ footer {
     border-color: #00b4ff;
     transform: translateX(5px);
 }
-
 
 .date-badge {
     background-color: #0077cc;
@@ -496,9 +670,8 @@ footer {
     margin-top: 4px;
 }
 
-
 .infos-evenement {
-    flex: 1;
+    flex: 1 1 250px;
 }
 
 .infos-evenement h3 {
@@ -512,7 +685,6 @@ footer {
     color: #b0c4de;
     margin-bottom: 5px;
 }
-
 
 .visuel-evenement {
     position: relative;
@@ -550,12 +722,8 @@ footer {
     background-color: #0082c8;
 }
 
-
-
-   /*------------------------------galerie---------------------------*/
-
-
-   .galerie-section {
+/* ==================== GALERIE ==================== */
+.galerie-section {
     flex: 1;
     padding: 40px 80px;
     background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
@@ -588,6 +756,8 @@ footer {
     border: 1px solid #1c3d6e;
     border-radius: 14px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
     transition: transform 0.3s, border-color 0.3s;
 }
 
@@ -618,15 +788,8 @@ footer {
     color: #00b4ff;
 }
 
-
-
-
-
-/*------------------------------adhesion---------------------------*/
-
-
-
-   .adhesion-section {
+/* ==================== ADHÉSION ==================== */
+.adhesion-section {
     flex: 1;
     padding: 40px 80px;
     background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
@@ -636,12 +799,12 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     gap: 50px;
 }
 
-
 .formulaire-carte {
-    flex: 1;
+    flex: 1 1 400px;
     max-width: 520px;
     background-color: rgba(13, 31, 61, 0.85);
     border: 1px solid #1c3d6e;
@@ -725,9 +888,8 @@ footer {
     background-color: #0082c8;
 }
 
-/* Bloc avantages & engrenage à droite */
 .adhesion-deco {
-    flex: 1;
+    flex: 1 1 350px;
     max-width: 450px;
     background-color: rgba(13, 31, 61, 0.5);
     border: 1px solid #1c3d6e;
@@ -758,12 +920,8 @@ footer {
     color: #d0dceb;
 }
 
-
-
-   /*------------------------------contact---------------------------*/
-
-
-   .contact-section {
+/* ==================== CONTACT ==================== */
+.contact-section {
     flex: 1;
     padding: 40px 80px;
     background: linear-gradient(135deg, #050d1a 0%, #0a1f3d 100%);
@@ -787,12 +945,12 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    flex-wrap: wrap;
     gap: 45px;
 }
 
-
 .infos-contact {
-    flex: 1;
+    flex: 1 1 320px;
     max-width: 440px;
     display: flex;
     flex-direction: column;
@@ -829,210 +987,18 @@ footer {
     color: #d0dceb;
 }
 
-
 .formulaire-carte h2 {
     font-size: 22px;
     margin-bottom: 18px;
     color: #ffffff;
 }
 
-/*------------------------------index   2---------------------------*/
-
-
-   .apercu-section {
-    padding: 40px 50px 55px;
-    background-color: #061021;
-    border-top: 1px solid #132a4a;
-}
-
-.apercu-grille {
-    display: flex;
-    gap: 30px;
-    align-items: flex-start;
-}
-
-.bloc-apercu {
-    flex: 1;
-    background-color: rgba(13, 31, 61, 0.7);
-    border: 1px solid #1c3d6e;
-    border-radius: 14px;
-    padding: 22px;
-}
-
-.entete-bloc {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-}
-
-.entete-bloc h2 {
-    font-size: 22px;
-    color: #ffffff;
-}
-
-.lien-voir-tout {
-    color: #00b4ff;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.lien-voir-tout:hover {
-    text-decoration: underline;
-}
-
-/* Mini cartes Projets */
-.mini-projets {
-    display: flex;
-    gap: 14px;
-}
-
-.mini-carte {
-    flex: 1;
-    background-color: #071326;
-    border: 1px solid #1c3d6e;
-    border-radius: 10px;
-    padding: 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.mini-carte img {
-    width: 100%;
-    height: 95px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 10px;
-}
-
-.mini-carte h3 {
-    font-size: 15px;
-    margin-bottom: 5px;
-}
-
-.mini-carte p {
-    font-size: 12px;
-    color: #b0c4de;
-    margin-bottom: 10px;
-    line-height: 1.4;
-}
-
-.badge {
-    align-self: flex-start;
-    font-size: 11px;
-    font-weight: bold;
-    padding: 3px 8px;
-    border-radius: 12px;
-}
-
-.badge-bleu {
-    background-color: rgba(0, 180, 255, 0.2);
-    color: #00b4ff;
-}
-
-.badge-violet {
-    background-color: rgba(145, 90, 255, 0.2);
-    color: #b388ff;
-}
-
-.badge-vert {
-    background-color: rgba(0, 200, 120, 0.2);
-    color: #4ce0a5;
-}
-
-/* Mini cartes Événements */
-.mini-evenements {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 20px;
-}
-
-.mini-event {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    background-color: #071326;
-    border: 1px solid #1c3d6e;
-    border-radius: 10px;
-    padding: 12px;
-}
-
-.mini-date {
-    background-color: #0077cc;
-    border-radius: 8px;
-    width: 48px;
-    height: 52px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-}
-
-.mini-date strong {
-    font-size: 18px;
-    line-height: 1;
-}
-
-.mini-date span {
-    font-size: 11px;
-}
-
-.mini-event-infos {
-    flex: 1;
-}
-
-.mini-event-infos h3 {
-    font-size: 15px;
-    margin-bottom: 4px;
-}
-
-.mini-event-infos p {
-    font-size: 12px;
-    color: #b0c4de;
-}
-
-.btn-mini-inscrire {
-    background-color: #00a8ff;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: bold;
-    padding: 6px 10px;
-    border-radius: 6px;
-    flex-shrink: 0;
-}
-
-.btn-mini-inscrire:hover {
-    background-color: #0082c8;
-}
-
-/*------------------------------adhestion    2---------------------------*/
-
-.appel-adhesion {
-    background-color: rgba(0, 180, 255, 0.08);
-    border: 1px dashed #00b4ff;
-    border-radius: 10px;
-    padding: 15px;
+/* ==================== FOOTER ==================== */
+footer {
     text-align: center;
-}
-
-.appel-adhesion h3 {
-    font-size: 16px;
-    margin-bottom: 5px;
-}
-
-.appel-adhesion p {
+    padding: 15px;
+    background-color: #040a14;
     font-size: 13px;
-    color: #c0d2e6;
-    margin-bottom: 12px;
-}
-
-.appel-adhesion .btn-primaire {
-    display: inline-block;
-    padding: 9px 18px;
-    font-size: 13px;
+    color: #7a8fa6;
+    border-top: 1px solid #132a4a;
 }
